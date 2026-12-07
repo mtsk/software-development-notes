@@ -23,8 +23,6 @@
 
 ## **3. Skills repository**
 
-[GitHub Vs. Bitbucket: Which Code Hosting Platform is Best? - Hatica](https://images.openai.com/static-rsc-4/h6nY0yf7JsEycY0Sx4mRb8nNKCcIcOBcXiDBB5zoyQB53kJfJ3b9fumZfym32-9QtI9bMIOfte8A4pxGn5j31kvTkB5L6rFXiUBQgJque7-Zjv7CR_c2oXmVt6Bh1m44flmqva6djfbFywIxlr_rYABjp8Znp5gQnvWf0wXwtYs?purpose=inline)
-
 [**Matt Pocock – Skills for Real Engineers**](https://github.com/mattpocock/skills?utm_source=chatgpt.com)
 
 Reusable skills for AI coding agents
