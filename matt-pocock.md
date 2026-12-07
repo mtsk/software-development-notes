@@ -39,7 +39,7 @@ Useful skills:
 - `tdd` – Test-driven development
 - `code-review` – Code review
 - `improve-codebase-architecture` – Architecture improvement
-- `teach` - learn about any topic that you do not fully understand
+- `teach` - Learn about any topic that you do not fully understand
 
 ## **4. Main takeaway**
 
