@@ -1,4 +1,8 @@
-# **Chapter 1 – Introduction**
+Mark Richards & Neal Ford: Fundamentals of Software Architcture
+
+---
+
+## **Chapter 1 – Introduction**
 Software architecture is a continuous process of making informed decisions, balancing trade-offs, and adapting the system to evolving business and technical needs.
 
 ### **1. Four Dimensions of Software Architecture**
