@@ -1,4 +1,6 @@
 Mark Richards & Neal Ford: Fundamentals of Software Architcture
+*Source: [Architectural Thinking (O'Reilly)](hhttps://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/).*
+
 ---
 
 ## **Chapter 1 – Introduction**
