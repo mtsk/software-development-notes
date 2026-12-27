@@ -1,5 +1,5 @@
 Mark Richards & Neal Ford: Fundamentals of Software Architcture
-
+*Source: O'Reilly(https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/).*
 ---
 
 ## **Chapter 1 – Introduction**
@@ -50,5 +50,3 @@ Architectural thinking means looking beyond individual implementation details: u
 - Architects should remain hands-on to understand implementation challenges.
 - Contribute through prototypes, bug fixes, technical debt reduction, and automation.
 - Stay connected to development teams.
-
-*Source: [Chapter 2 – Architectural Thinking (O'Reilly)](https://www.oreilly.com/library/view/fundamentals-of-software/9781098175504/ch02.html?utm_source=chatgpt.com).*
